@@ -12,6 +12,7 @@ from sensor_msgs.msg import LaserScan
 
 
 class ScanSpeedLimiterNode(Node):
+
     def __init__(self):
         super().__init__('scan_speed_limiter_node')
 
